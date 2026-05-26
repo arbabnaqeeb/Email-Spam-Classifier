@@ -6,7 +6,8 @@ import string
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
 nltk.download('stopwords', quiet=True)
-
+nltk.download('punkt', quiet=True)
+nltk.download('punkt_tab', quiet=True)
 sw = stopwords.words('english')
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
