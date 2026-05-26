@@ -5,7 +5,9 @@ import string
 
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
+nltk.download('stopwords', quiet=True)
 
+sw = stopwords.words('english')
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
     page_title="Spam Detector",
